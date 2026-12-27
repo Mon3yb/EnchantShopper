@@ -47,3 +47,7 @@ bind-on-pickup items are not from the client tables and are unconfirmed.
 
 `luajit tests/run.lua` from the addon folder runs the logic and a smoke run of the window against
 stand-ins for the WoW API.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE).
