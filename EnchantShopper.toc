@@ -1,0 +1,15 @@
+## Interface: 16001
+## Title: EnchantShopper
+## Notes: Plan enchants for your gear, see what the mats cost, send them to Auctionator and hand them to an enchanter.
+## Version: 0.3.0
+## Author: Mon3yb
+## IconTexture: Interface\Icons\Trade_Engraving
+## Category: Professions
+## Category-deDE: Berufe
+## SavedVariables: EnchantShopper_DB
+## OptionalDeps: Auctionator
+
+Data.lua
+Core.lua
+UI.lua
+Trade.lua
