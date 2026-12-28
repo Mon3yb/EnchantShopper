@@ -24,23 +24,22 @@ WoW: Forever addon for players who are not enchanters: plan enchants per gear sl
   them first, add new verified facts there.
 - Unclear client behaviour: write a `/probe` plan, do not guess and install.
 
-## State at 0.3.0 (2026-12-28)
+## State at 0.3.0 (2026-12-29)
 
-Installed and pushed. Seen in the game: only up to 0.1.3 (window opens, gear and options listed,
-"Missing Enchant" label). Not yet seen in the game:
+Installed and pushed. Seen in the game by the user (2026-12-29, no screenshots or error text given):
+
+- 0.1.5 bigger window and 0.2.0 flat design: "the look is much better"
+- 0.3.0 editable whisper in "Preview plan": "seems to work" (not confirmed that the enchanter received it,
+  nor the "First Surname" target form)
+- 0.3.0 reading a clicked `[Enchanting]` link: opened enchanters show up as knowing the planned enchant.
+  Which of `TRADE_SKILL_SHOW`, `TRADE_SKILL_LIST_UPDATE`, `TRADE_SKILL_DATA_SOURCE_CHANGED` fires is still
+  unknown; all three stay registered.
+
+Not yet seen in the game:
 
 - 0.1.4 spell descriptions preloaded at login
-- 0.1.5 bigger window (860x606), roomier rows
-- 0.2.0 flat design (title strip, underlined tabs, flat buttons, scroll marker, custom checkbox and edit box)
-- 0.3.0 editable whisper in "Preview plan" (multi-line edit box height, pink text colour are guesses)
-- 0.3.0 reading a clicked `[Enchanting]` link: listens to `TRADE_SKILL_SHOW`, `TRADE_SKILL_LIST_UPDATE` and
-  `TRADE_SKILL_DATA_SOURCE_CHANGED` because the probe did not record which one fires
-
-Never confirmed in the game since 0.1.0:
-
-- whisper target as "First Surname"
-- Trade channel `zoneChannelID` = 2 for the chat watch
 - trade panel position, and that a finished enchant leaves the plan and marks the partner "recently used"
+- Trade channel `zoneChannelID` = 2 for the chat watch
 - source notes of bind-on-pickup enchant items (written from memory of Classic Era)
 
 ## Ideas not built
